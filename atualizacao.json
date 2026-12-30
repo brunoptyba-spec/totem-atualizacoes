@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.11.apk",
-  "sha256": "fdacc60cab21c6fd03ff6450abddb3bf8b4415f562612582dc70ae6590121f33",
-  "notas": "Versão de teste da atualização",
+  "versionCode": 13,
+  "versionName": "1.11.2",
+  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.11.2.apk",
+  "sha256": "8b7d5229ef4a7c1ba6d5d18e3348872824f8d379b348d839b8d28bf145f43689",
+  "notas": "Segunda versão de teste da atualização",
   "publicado": "2026-12-30"
 }
