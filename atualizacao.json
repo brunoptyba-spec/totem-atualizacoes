@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.14",
-  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.14.apk",
-  "sha256": "1621a5b391c5e275083c62fa672bd2d4a7da92046272633a74e35d23082cc6c6",
-  "notas": "Configurações reduzidas ao nome do totem",
+  "versionCode": 18,
+  "versionName": "1.15",
+  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.15.apk",
+  "sha256": "18993b64764a8f6b4f657b46064fbaf835cfb50816606d205c0689ef9c60fa48",
+  "notas": "Modo quiosque no totem preparado",
   "publicado": "2026-12-31"
 }
