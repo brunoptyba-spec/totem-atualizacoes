@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.13",
-  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.13.apk",
-  "sha256": "2cf091df0e4118403d68da0ae0e292550b0bac1c7a753d5171135d93cb1f9d06",
-  "notas": "Câmera sempre ligada",
+  "versionCode": 17,
+  "versionName": "1.14",
+  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.14.apk",
+  "sha256": "1621a5b391c5e275083c62fa672bd2d4a7da92046272633a74e35d23082cc6c6",
+  "notas": "Configurações reduzidas ao nome do totem",
   "publicado": "2026-12-31"
 }
