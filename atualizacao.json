@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.15",
-  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.15.apk",
-  "sha256": "18993b64764a8f6b4f657b46064fbaf835cfb50816606d205c0689ef9c60fa48",
-  "notas": "Modo quiosque no totem preparado",
-  "publicado": "2026-12-31"
+  "versionCode": 19,
+  "versionName": "1.16",
+  "apk": "https://raw.githubusercontent.com/brunoptyba-spec/totem-atualizacoes/main/apk/TotemShowFoto-1.16.apk",
+  "sha256": "0e84fc32fee39736537881f956afa01657ab513b0e30e4465cac72b59a167b6c",
+  "notas": "Fotos guardadas 7 dias no aparelho",
+  "publicado": "2027-01-01"
 }
